@@ -46,7 +46,7 @@ Afgelopen week was iets minder snel gegaan zoals ik had gehoopt. Ik liep best we
 
 >uit eindelijk heb ik maar gewoon simpel blauwe achtergrond gedaan zodat ik verder kan gaan met de rest!<
 
-## Wat nu?
+## Wat nu? 😣
 Ik weet wat ik minimaal wil opleveren en dat is: Een responsive website, met werkende form en een paar stickers. En dat is precies wat ik deze week ga doen.
 
 Het afmaken van desktop view, form afstylen en stickers toevoegen.
