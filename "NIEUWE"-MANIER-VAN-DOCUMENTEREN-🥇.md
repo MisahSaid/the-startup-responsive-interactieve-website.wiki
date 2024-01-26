@@ -1,1 +1,1 @@
-.
+[1. Analyseren](https://github.com/MisahSaid/the-startup-responsive-interactieve-website/wiki/ANALYSEREN-%F0%9F%94%8E)
